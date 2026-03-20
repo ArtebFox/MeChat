@@ -1,0 +1,41 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "mechat-d49ea",
+          "appId": "1:506677091502:android:79bdc2a25bcba70672213f",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "mechat-d49ea",
+          "configurations": {
+            "android": "1:506677091502:android:79bdc2a25bcba70672213f",
+            "ios": "1:506677091502:ios:9d61ea65e258ee9872213f",
+            "macos": "1:506677091502:ios:9d61ea65e258ee9872213f",
+            "web": "1:506677091502:web:3911bd8cf5cbc66a72213f",
+            "windows": "1:506677091502:web:f0b58da980f6afd172213f"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint"
+      ]
+    }
+  ]
+}
